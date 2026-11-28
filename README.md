@@ -31,7 +31,7 @@ Requisitos: Python 3.10 ou superior (recomendado 3.12 ou 3.13).
 
 ```bash
 git clone https://github.com/anabrunats/space-dog.git
-cd space-dogs
+cd space-dog
 pip install -r requirements.txt
 python main.py
 ```
